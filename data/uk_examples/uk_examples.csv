@@ -1,0 +1,51 @@
+label,theme,text
+spam,parcel,Royal Mail: Your parcel is awaiting delivery. A redelivery fee of £1.45 is required. Pay now at https://royalmail-redelivery.example/pay to avoid return to sender.
+spam,parcel,Evri: We tried to deliver your parcel today but nobody was home. Reschedule here: https://evri-rebook.example/track
+spam,parcel,DPD: Your package has been held at our depot due to an incomplete address. Update your details within 24 hours: https://dpd-depot-update.example
+spam,tax,HMRC: You are eligible for a tax refund of £276.48. Claim your refund now at https://hmrc-refund-claim.example before it expires.
+spam,tax,GOV.UK: Our records show you have an outstanding tax debt. Failure to pay today may result in legal action. Settle at https://gov-uk-payments.example
+spam,family,"Hi Mum, I dropped my phone down the toilet and this is my new number. Can you text me back on this one as soon as you see it? x"
+spam,family,"Hi Dad it's me, my phone broke so I'm using a friend's. I need to pay a bill today and my banking app won't work, can you send £480 and I'll pay you back tomorrow?"
+spam,bank,"Barclays: A new payee was added to your account. If this was NOT you, cancel immediately at https://barclays-secure-cancel.example"
+spam,bank,"HSBC ALERT: A payment of £899.00 to Currys is pending. If you did not authorise this, call our fraud team now on 07700 900123."
+spam,bank,Monzo: Your account has been temporarily locked due to unusual activity. Verify your identity to restore access: https://monzo-verify-id.example
+spam,bank,NatWest: You have successfully registered a new device. Not you? Visit https://natwest-device-remove.example to remove it.
+spam,energy,Cost of Living Payment: You are eligible for the £350 energy support scheme. Apply before the deadline at https://energy-support-apply.example
+spam,energy,British Gas: Your latest bill payment failed. To avoid disconnection update your payment details today: https://britishgas-billing.example
+spam,nhs,NHS: You have been in close contact with someone who has tested positive. Order your free test kit at https://nhs-test-order.example (postage £0.99).
+spam,tv,TV Licensing: Your Direct Debit could not be collected. Your licence will be cancelled unless you update your details at https://tvlicence-renew.example
+spam,subscription,Netflix: Your membership has been suspended because we could not process your payment. Update your billing information: https://netflix-billing-uk.example
+spam,subscription,Apple: Your Apple ID has been locked for security reasons. Unlock it within 12 hours at https://appleid-unlock.example or it will be disabled.
+spam,prize,"Congratulations! Your mobile number has won £5,000 in the Tesco Clubcard prize draw. Text CLAIM to 07700 900456 or visit https://tesco-winner.example"
+spam,prize,You have been selected for a free £100 Amazon gift card. Only 3 left! Claim yours in the next 10 minutes: https://amzn-giftcard-uk.example
+spam,job,"Hi, I'm Sarah from Indeed recruitment. We have a remote part-time job paying £300 to £500 per day, no experience needed. Message me on WhatsApp 07700 900789 for details."
+spam,investment,"URGENT: Turn £250 into £5,000 in two weeks with our guaranteed crypto trading platform. Limited places. Register now https://quick-crypto-profit.example"
+spam,parking,PCN Notice: You have an unpaid parking charge. Pay £20 today or the fine will increase to £160. Pay at https://pcn-parking-fine.example
+spam,mobile,O2: We were unable to process your latest bill. Please update your payment details at https://o2-billing-update.example to avoid service suspension.
+spam,mobile,EE: You have a new voicemail. Listen now: https://ee-voicemail-listen.example
+spam,bank,Your Santander card ending 4471 has been used at ARGOS for £649.99. If this was not you reply NO immediately and an agent will call you.
+ham,parcel,Your Royal Mail parcel is due to be delivered today between 11:20 and 13:20. If you are not in we will leave it with a neighbour or in your safe place.
+ham,parcel,Your Amazon order has been delivered and left in your porch. Thanks for shopping with us.
+ham,parcel,DPD: Your parcel from ASOS will be delivered tomorrow by your driver Mark. You can track it in the DPD app.
+ham,bank,"Your Monzo salary has arrived early. £1,850.00 from ACME LTD is now available."
+ham,bank,"Barclays: Your one-time passcode is 482913. Never share this code with anyone, including Barclays staff."
+ham,bank,NatWest: You have a new statement available to view in the mobile app.
+ham,nhs,NHS reminder: you have an appointment at Laindon Health Centre on Tuesday 8 December at 09:40. Reply CANCEL if you can no longer attend.
+ham,nhs,"Your prescription is ready to collect from Boots Pharmacy, Town Square. Please bring ID."
+ham,family,"Hi Mum, just landed safely. Will call you when I get to the hotel x"
+ham,family,"Running about 10 mins late, the train is delayed at Stratford again. Order me a flat white please!"
+ham,family,Are you still coming for dinner on Sunday? Dad is doing a roast. Let me know numbers by Friday.
+ham,friends,Fancy the pub quiz on Thursday? We need a fourth person and you're the only one who knows any geography.
+ham,friends,"Thanks for last night, lovely to see you both. I think I left my umbrella at yours, no rush."
+ham,work,"Morning, the 10am meeting has moved to 2pm in room 3. Can you bring the printed agenda?"
+ham,work,Your interview is confirmed for Wednesday at 11:00 at our Canary Wharf office. Please ask for Priya at reception.
+ham,energy,Octopus Energy: your smart meter reading has been received. Your next bill will be ready on the 14th.
+ham,mobile,EE: You have used 80% of your monthly data allowance. Your allowance resets on the 21st.
+ham,mobile,O2: Your bill for November is £18.00 and will be taken by Direct Debit on or after 5 December.
+ham,travel,Trainline: your e-ticket for London Liverpool Street to Norwich on 12 Dec is ready in the app. Have a good journey.
+ham,travel,Your Uber is arriving in 2 minutes. Look for a silver Toyota Prius.
+ham,shopping,Tesco: your Click+Collect order is ready. Collect between 4pm and 5pm today from the Pitsea Extra store.
+ham,shopping,Argos: your order is ready to collect. Show your collection code 7 4 1 9 2 in store.
+ham,council,Basildon Council: reminder that your garden waste collection is tomorrow. Please put your bin out by 7am.
+ham,dentist,Reminder from Bright Smile Dental: your check-up is on Friday at 15:15. Please arrive 5 minutes early.
+ham,school,Parents evening booking is now open. Please log in to the school portal to choose a time slot.

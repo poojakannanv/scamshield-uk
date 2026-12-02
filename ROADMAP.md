@@ -5,13 +5,13 @@
 
 ## Step 1: Repository setup
 - [x] Scaffold folders, README, ROADMAP, CLAUDE.md, licence and .gitignore
-- [ ] Create the GitHub repository and push the scaffold
+- [x] Create the GitHub repository and push the scaffold
 - [ ] Open one issue for each step below
 
 ## Step 2: Data
 - [ ] Download the UCI SMS Spam Collection into `data/raw/`
 - [ ] Explore it in a notebook: class balance, message lengths, common words
-- [ ] Write the first batch of UK-style examples into `data/uk_examples/`
+- [x] Write the first batch of UK-style examples into `data/uk_examples/`
 
 ## Step 3: Train the classifier
 - [ ] TF-IDF features and logistic regression baseline

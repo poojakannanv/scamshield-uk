@@ -49,6 +49,7 @@ api/          FastAPI app (Vercel Python functions)
 model/        Exported ONNX model and vocabulary
 notebooks/    Training and evaluation notebook
 data/         Dataset notes and UK-style examples
+scripts/      Dataset download script
 tests/        pytest tests and the evaluation set
 web/          Next.js frontend
 docs/         Screenshots
