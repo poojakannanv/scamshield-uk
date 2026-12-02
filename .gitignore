@@ -27,3 +27,6 @@ next-env.d.ts
 
 # misc
 .DS_Store
+
+# trained model (rebuild with: python -m scamshield.train)
+model/classifier.joblib

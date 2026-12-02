@@ -49,3 +49,108 @@ ham,shopping,Argos: your order is ready to collect. Show your collection code 7 
 ham,council,Basildon Council: reminder that your garden waste collection is tomorrow. Please put your bin out by 7am.
 ham,dentist,Reminder from Bright Smile Dental: your check-up is on Friday at 15:15. Please arrive 5 minutes early.
 ham,school,Parents evening booking is now open. Please log in to the school portal to choose a time slot.
+spam,family,"Hi mum my phone is broken, this is my temporary number. Save it and message me on WhatsApp when you get this"
+spam,family,Mum it's me. I've lost my phone and I'm locked out of my bank. Can you pay my rent for me today and I'll transfer it back on Friday? I'll send the details
+spam,family,"Hey dad, new number, old phone got smashed. Are you busy? I need a quick favour and it's a bit urgent"
+spam,family,"Hi mum, texting from a friend's phone as mine is being repaired. I need to pay an invoice today or I get a late fee. Could you pay it for me? It's £1,240"
+spam,family,"Mum please don't call, the microphone on this phone doesn't work. Can you send £600 to the account I text you? I'll explain later x"
+spam,family,"Hi it's your daughter, I've changed networks so delete my old number. Can you help me with a payment please, my online banking is blocked for 48 hours"
+spam,family,"Dad I'm in a bit of trouble, I need to pay the landlord before 5pm and my card has been declined. Can you send it and I'll sort it at the weekend"
+spam,family,"Hi Nan, it's me, I've got a new phone. Can you do me a favour and buy two £100 Apple gift cards and send me the codes? I'll pay you back"
+spam,family,"Hello mum, this is my new number. My phone fell in the sink. Message me back on here not the old one"
+spam,family,"Hi mum, did you get my last message? I need the money today, please send it to the account details below as soon as you can"
+spam,parcel,Royal Mail: Your item could not be delivered as no one was available to sign. Book a new delivery slot at https://royalmail-slots.example
+spam,parcel,Evri: Your parcel has a customs charge of £2.99 outstanding. Pay to release it: https://evri-customs-fee.example
+spam,parcel,Yodel: we missed you. Your parcel will be returned to the sender unless you rearrange delivery today https://yodel-rearrange.example
+spam,parcel,UPS: Your shipment is on hold because of an unpaid import fee. Complete payment here https://ups-import-pay.example
+spam,parcel,Your package could not be delivered due to an incorrect house number. Please confirm your address: https://parcel-address-confirm.example
+spam,bank,Lloyds: We have detected a login from a new device in Manchester. If this was not you secure your account now at https://lloyds-secure-login.example
+spam,bank,Nationwide: Your card has been suspended. To reactivate it confirm your details at https://nationwide-reactivate.example
+spam,bank,"Starling Bank: A direct debit of £1,299 to CRYPTO EX has been set up. If you did not request this call 07700 900321 immediately"
+spam,bank,This is the Barclays fraud team. We have blocked a suspicious payment. Move your funds to a safe account by calling 07700 900654 now
+spam,bank,"Your one-time passcode is 771204. If you did not request this, your account is at risk. Verify here: https://secure-otp-verify.example"
+spam,bank,Revolut: your account will be closed within 24 hours due to missing identity checks. Complete verification: https://revolut-id-check.example
+spam,bank,PayPal: We noticed unusual activity and limited your account. Restore full access at https://paypal-restore-uk.example
+spam,tax,HMRC: Your Self Assessment shows an overpayment. A refund of £412.90 is ready. Submit your bank details at https://hmrc-self-assessment-refund.example
+spam,tax,"DVLA: Your vehicle tax payment has failed. Update your details today to avoid a £1,000 fine: https://dvla-tax-update.example"
+spam,tax,DVLA: You are due a vehicle tax refund of £48.65. Claim online at https://dvla-refund-claim.example
+spam,tax,GOV.UK: You have an outstanding penalty charge for entering a Clean Air Zone. Pay within 24 hours at https://caz-penalty-pay.example
+spam,tax,DWP: You are eligible for a Winter Heating Subsidy of £300. Applications close today. Apply: https://dwp-winter-payment.example
+spam,energy,Ofgem: You are owed an energy rebate of £400. Enter your bank details to receive it: https://ofgem-rebate.example
+spam,energy,Thames Water: your account is in arrears. Pay now to avoid your supply being restricted https://thameswater-payments.example
+spam,subscription,Amazon Prime: your payment method was declined and your membership will end today. Update it at https://prime-renewal-uk.example
+spam,subscription,Disney+: We could not renew your subscription. Update your card details within 24 hours https://disneyplus-billing.example
+spam,subscription,"Spotify: Your Premium payment failed. Avoid losing your playlists, confirm your card at https://spotify-payment-retry.example"
+spam,tv,TV Licensing: You are eligible for a refund of £159. Claim before it expires at https://tvl-refund.example
+spam,mobile,Vodafone: Your account has been selected for a loyalty reward. Claim your free handset upgrade at https://vodafone-loyalty-gift.example
+spam,mobile,Three: your SIM will be deactivated in 24 hours unless you verify your details at https://three-sim-verify.example
+spam,nhs,NHS: You are eligible to apply for a free digital health pass. Apply now at https://nhs-pass-apply.example
+spam,nhs,NHS: You missed your scheduled appointment and a £15 charge applies. Pay at https://nhs-missed-fee.example
+spam,job,"Hello, we saw your CV online. Earn £150 to £400 a day liking videos from home, flexible hours. Reply YES or contact us on WhatsApp 07700 900112"
+spam,job,Amazon is hiring part-time remote staff in the UK. Daily pay £200 to £600. No interview needed. Add our recruiter on Telegram to start today
+spam,job,"Congratulations, your application has been shortlisted. Pay the £35 DBS processing fee to secure your start date: https://jobs-dbs-fee.example"
+spam,investment,"Martin Lewis recommends this new Bitcoin platform. Brits are making £3,000 a week. Register before places run out https://money-expert-bitcoin.example"
+spam,investment,"Your trading account balance is £18,442.10. To withdraw, pay the release fee of £250 at https://withdraw-release-fee.example"
+spam,prize,You have won a £500 ASDA voucher in our monthly customer draw. Confirm your address to receive it https://asda-voucher-winner.example
+spam,prize,"National Lottery: your ticket has won £25,000. To claim, send your full name, address and bank details to claims@lotto-prize-office.example"
+spam,parking,Parking Charge Notice: our records show an unpaid fine for your vehicle. Pay £35 now before it increases https://parking-charge-pay.example
+spam,parking,Dart Charge: you have an unpaid crossing. Pay within 48 hours to avoid a £70 penalty at https://dartcharge-pay-now.example
+spam,shopping,"Your Tesco Clubcard points expire today. You have 4,000 points worth £40. Redeem now at https://clubcard-points-redeem.example"
+spam,shopping,Facebook Marketplace: the buyer has paid for your item. To receive the funds confirm your card details at https://marketplace-payout.example
+spam,council,"Council Tax: you have been placed in the wrong band and are owed £1,138. Claim your rebate at https://counciltax-rebate-claim.example"
+spam,security,Microsoft: your computer has been infected. Call our support technicians on 07700 900888 immediately to avoid data loss
+ham,bank,Barclays: You paid £42.10 to TESCO STORES on your card ending 2291. Not you? Call the number on the back of your card.
+ham,bank,Lloyds Bank: your verification code is 305518. Don't share it with anyone. We'll never call to ask for it.
+ham,bank,HSBC: Your statement for November is ready. Log on to the mobile banking app to view it.
+ham,bank,Monzo: You spent £3.40 at Greggs. Your balance is now available in the app.
+ham,bank,Santander: Your Direct Debit to BASILDON COUNCIL for £142.00 will be collected on 1 December.
+ham,bank,Nationwide: We've sent a new debit card to your home address. It should arrive in 5 to 7 working days.
+ham,bank,Starling Bank: you received £25.00 from A SHARMA. Reference: dinner.
+ham,bank,"NatWest: 663201 is your one-time passcode to set up a new payee. Never share this code, not even with NatWest staff."
+ham,bank,Your Revolut card ending 8834 was declined at TFL TRAVEL because of insufficient funds. Top up in the app.
+ham,bank,PayPal: Your code is 918273. Never share this code.
+ham,bank,American Express: A payment of £320.00 has been received. Thank you.
+ham,parcel,Evri: Your parcel from Next has been delivered to your front porch. A photo is available in the Evri app.
+ham,parcel,"Royal Mail: Your item will be delivered today. If you're not in, we'll leave a card with details of what happens next."
+ham,parcel,Yodel: Your parcel is out for delivery today between 2pm and 4pm. Your driver is Sam.
+ham,parcel,Your Amazon parcel is 3 stops away. It will be delivered to your safe place.
+ham,parcel,InPost: your parcel is ready to collect from the locker at Tesco Pitsea. Your collection code is 558812. Collect within 3 days.
+ham,parcel,UPS: Your parcel was delivered and signed for by RECEPTION at 10:42.
+ham,mobile,Vodafone: your bill of £22.50 is ready to view in the My Vodafone app. It will be paid by Direct Debit on 9 December.
+ham,mobile,Three: You've used all your data for this month. Your allowance renews on the 3rd.
+ham,mobile,"giffgaff: your goodybag will renew tomorrow. You have enough credit, so there's nothing you need to do."
+ham,mobile,"Welcome to France. Calls, texts and data cost the same as at home on your plan. For help while abroad call 150."
+ham,mobile,Your Google verification code is 440912.
+ham,mobile,WhatsApp code: 331-908. Don't share this code with others.
+ham,energy,British Gas: your engineer visit is booked for Thursday 10 December between 8am and 1pm.
+ham,energy,Octopus Energy: your Direct Debit of £96.00 will be taken on the 15th. Nothing to do.
+ham,energy,Thames Water: we're repairing a burst main in your area. Your water pressure may be low until 6pm today. Sorry for the inconvenience.
+ham,energy,EDF: thanks for your meter reading. Your latest statement is now available in your online account.
+ham,nhs,NHS: your GP surgery invites you to book your flu vaccination. Call the surgery or book through the NHS App.
+ham,nhs,Your prescription has been sent to Well Pharmacy and will be ready to collect after 2pm tomorrow.
+ham,nhs,Reminder: your blood test is on Monday 7 December at 08:10 at Basildon Hospital outpatients. Please bring your form.
+ham,nhs,NHS: your test results are now available to view in the NHS App.
+ham,tax,HMRC: your Self Assessment tax return has been received. You do not need to do anything else.
+ham,tax,DVLA: your vehicle tax is due to expire on 31 December. You can renew online at GOV.UK or at a Post Office.
+ham,council,Basildon Council: your Council Tax Direct Debit of £142.00 has been collected. Thank you.
+ham,council,Essex County Council: Laindon Library will be closed on Friday for staff training. Loans due that day are extended.
+ham,shopping,Tesco: your delivery is on its way and will arrive between 6pm and 7pm. Your driver today is Dev.
+ham,shopping,"Sainsbury's: one item in your order was unavailable. We've sent a substitute, which you can hand back to the driver."
+ham,shopping,John Lewis: your order is ready to collect from Waitrose Billericay. Please bring your order number and ID.
+ham,shopping,"Boots: your Advantage Card has 1,240 points, worth £12.40 to spend in store."
+ham,shopping,Your Deliveroo order from Wagamama is on its way. Your rider will arrive in about 12 minutes.
+ham,subscription,Netflix: your verification code is 204417.
+ham,subscription,Your Spotify Premium payment of £11.99 was successful. Thanks for being a subscriber.
+ham,tv,TV Licensing: your TV Licence has been renewed. Your next payment of £14.54 will be taken on 2 January.
+ham,travel,c2c: the 07:42 from Basildon to London Fenchurch Street is delayed by 12 minutes because of a signalling fault.
+ham,travel,British Airways: online check-in is now open for your flight BA0432 to Amsterdam. Check in using the BA app.
+ham,travel,TfL: your contactless card was charged £8.10 for travel on 1 December. View your journey history in your account.
+ham,travel,Your National Express coach to Stansted departs at 05:15 from stop B. Please arrive 10 minutes early.
+ham,work,Reminder: your shift tomorrow starts at 7am. Please check the rota for any changes.
+ham,work,"Hi, this is Laura from Hays. Are you free for a quick call tomorrow about the developer role we discussed?"
+ham,dentist,Bright Smile Dental: thank you for attending today. Your next check-up is due in six months.
+ham,school,Woodlands School: school will close at 1:30pm on Friday for the end of term. Please arrange collection.
+ham,family,"Hi mum, I got a new phone today but kept the same number. Call you after work x"
+ham,family,Dad can you transfer me the £20 for nan's present when you get a minute? Same account as always. Thanks x
+ham,family,"Mum my phone is about to die, I'm on the 18:10 train, see you at the station"
+ham,friends,"I owe you £15 for the cinema, sending it now. What a film!"
