@@ -1,0 +1,23 @@
+[project]
+name = "scamshield-uk"
+version = "0.1.0"
+description = "Scam text and email checker: a trained classifier plus an AI agent"
+requires-python = ">=3.10"
+dependencies = []
+
+[dependency-groups]
+# Used on your laptop for exploring data and training the model.
+# The deployed API gets its own, much smaller, dependency list in a later step.
+train = [
+    "pandas>=2.0",
+    "scikit-learn>=1.4",
+    "matplotlib>=3.8",
+    "jupyterlab>=4.0",
+]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.5",
+]
+
+[tool.ruff]
+line-length = 100
