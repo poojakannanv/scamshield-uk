@@ -1,0 +1,47 @@
+{
+  "data": {
+    "uci_train": 4136,
+    "uci_test": 1035,
+    "uk_examples": 155
+  },
+  "baseline_uci_only": {
+    "uci_test": {
+      "precision": 0.953,
+      "recall": 0.939,
+      "f1": 0.946,
+      "scams_caught": 123,
+      "scams_missed": 8,
+      "genuine_flagged": 6,
+      "genuine_passed": 898
+    },
+    "uk_examples": {
+      "precision": 0.64,
+      "recall": 0.733,
+      "f1": 0.683,
+      "scams_caught": 55,
+      "scams_missed": 20,
+      "genuine_flagged": 31,
+      "genuine_passed": 49
+    }
+  },
+  "final_uci_plus_uk": {
+    "uci_test": {
+      "precision": 0.945,
+      "recall": 0.916,
+      "f1": 0.93,
+      "scams_caught": 120,
+      "scams_missed": 11,
+      "genuine_flagged": 7,
+      "genuine_passed": 897
+    },
+    "uk_examples_5_fold": {
+      "precision": 0.855,
+      "recall": 0.947,
+      "f1": 0.899,
+      "scams_caught": 71,
+      "scams_missed": 4,
+      "genuine_flagged": 12,
+      "genuine_passed": 68
+    }
+  }
+}
