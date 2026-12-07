@@ -9,18 +9,18 @@
 - [ ] Open one issue for each step below
 
 ## Step 2: Data
-- [ ] Download the UCI SMS Spam Collection into `data/raw/`
-- [ ] Explore it in a notebook: class balance, message lengths, common words
+- [x] Download the UCI SMS Spam Collection into `data/raw/`
+- [x] Explore it in a notebook: class balance, message lengths, common words
 - [x] Write the first batch of UK-style examples into `data/uk_examples/`
 
 ## Step 3: Train the classifier
-- [ ] TF-IDF features and logistic regression baseline
-- [ ] Train/test split, precision, recall, F1 and a confusion matrix
-- [ ] Record the results in the README
+- [x] TF-IDF features and logistic regression baseline
+- [x] Train/test split, precision, recall, F1 and confusion counts
+- [x] Record the results in the README
 
 ## Step 4: Export the model
-- [ ] Export to ONNX
-- [ ] Check ONNX predictions match scikit-learn on the test set
+- [x] Export to `model/model.json` with a plain-Python predictor (chosen over ONNX: no runtime dependencies, and it can report which terms raised the score)
+- [x] Check the exported model matches scikit-learn on every message
 
 ## Step 5: API
 - [ ] FastAPI app with `/api/health` and `/api/classify`
