@@ -1,10 +1,10 @@
 # ScamShield UK
 
-Scam text and email checker: a scikit-learn classifier (exported to ONNX) scores the message, then an LLM agent with tools checks links and domains and explains the red flags. Portfolio project built from public knowledge and public datasets only.
+Scam text and email checker: a scikit-learn classifier (exported to `model/model.json` and scored in plain Python) scores the message, then an LLM agent with tools checks links and domains and explains the red flags. Portfolio project built from public knowledge and public datasets only.
 
 ## Stack
 
-Python (FastAPI, Pydantic, onnxruntime) on Vercel Python functions; scikit-learn and pandas for training in `notebooks/`; Groq or Gemini free tier for the agent; Next.js, TypeScript and Tailwind in `web/`.
+Python (FastAPI, Pydantic) on Vercel Python functions, with no ML libraries at runtime; scikit-learn for training in `scamshield/train.py`; Groq or Gemini free tier for the agent; Next.js, TypeScript and Tailwind in `web/`.
 
 ## Conventions
 
