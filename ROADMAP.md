@@ -23,9 +23,9 @@
 - [x] Check the exported model matches scikit-learn on every message
 
 ## Step 5: API
-- [ ] FastAPI app with `/api/health` and `/api/classify`
-- [ ] Pydantic request and response models, input length limits
-- [ ] pytest tests
+- [x] FastAPI app with `/api/health` and `/api/classify`
+- [x] Pydantic request and response models, input length limits
+- [x] pytest tests
 
 ## Step 6: Agent tools
 - [ ] Link extraction and unshortening
