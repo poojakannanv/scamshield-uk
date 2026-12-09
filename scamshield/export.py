@@ -11,7 +11,6 @@ plain-Python predictor and fails if they ever disagree.
 """
 
 import json
-from pathlib import Path
 
 import joblib
 

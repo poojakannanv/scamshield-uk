@@ -3,7 +3,11 @@ name = "scamshield-uk"
 version = "0.1.0"
 description = "Scam text and email checker: a trained classifier plus an AI agent"
 requires-python = ">=3.10"
-dependencies = []
+# What the deployed API needs. Keep this in step with requirements.txt,
+# which is the file Vercel reads.
+dependencies = [
+    "fastapi>=0.115",
+]
 
 [dependency-groups]
 # Used on your laptop for exploring data and training the model.
@@ -17,6 +21,8 @@ train = [
 dev = [
     "pytest>=8.0",
     "ruff>=0.5",
+    "httpx2>=2.0",  # needed by FastAPI's test client
+    "uvicorn>=0.30",  # local server
 ]
 
 [tool.ruff]
