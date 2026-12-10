@@ -6,7 +6,7 @@ A scam classifier trained for this project scores the message. An AI agent then 
 
 Built by Pooja Kannan as a portfolio project.
 
-**Status:** in development. The classifier is trained and exported (Steps 1 to 4 of 10). See [ROADMAP.md](./ROADMAP.md).
+**Status:** in development. The classifier, API and agent tools are built (Steps 1 to 6 of 10). See [ROADMAP.md](./ROADMAP.md).
 
 ## How it works
 
@@ -23,7 +23,7 @@ FastAPI endpoint (Vercel Python function)
              - domain age lookup (RDAP)
              - lookalike domain check against UK brands
              - known malicious URL check (URLhaus)
-             - UK reporting routes (7726, report@phishing.gov.uk, Action Fraud)
+             - UK reporting routes (7726, report@phishing.gov.uk, Report Fraud)
       |
       v
 Result: risk score, red flags, what to do next
@@ -47,7 +47,7 @@ Pasted messages are not stored.
 ```
 api/          FastAPI app (Vercel Python functions)
 model/        Exported model (model.json) and evaluation results (metrics.json)
-scamshield/   Text clean-up, training, export and the plain-Python predictor
+scamshield/   Text clean-up, training, export, the plain-Python predictor and the agent tools
 notebooks/    Training and evaluation notebook
 data/         Dataset notes and UK-style examples
 scripts/      Dataset download script

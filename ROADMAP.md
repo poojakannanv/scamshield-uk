@@ -28,12 +28,12 @@
 - [x] pytest tests
 
 ## Step 6: Agent tools
-- [ ] Link extraction and unshortening
-- [ ] Domain age lookup (RDAP)
-- [ ] Lookalike domain check against a UK brand list
-- [ ] URLhaus check
-- [ ] Reporting routes table
-- [ ] Unit tests for each tool
+- [x] Link extraction and unshortening
+- [x] Domain age lookup (RDAP)
+- [x] Lookalike domain check against a UK brand list
+- [x] URLhaus check
+- [x] Reporting routes table
+- [x] Unit tests for each tool
 
 ## Step 7: Agent
 - [ ] Tool-calling loop with a swappable provider (Groq or Gemini)
