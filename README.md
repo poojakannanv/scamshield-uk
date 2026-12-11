@@ -6,7 +6,7 @@ A scam classifier trained for this project scores the message. An AI agent then 
 
 Built by Pooja Kannan as a portfolio project.
 
-**Status:** in development. The classifier, API and agent tools are built (Steps 1 to 6 of 10). See [ROADMAP.md](./ROADMAP.md).
+**Status:** in development. The classifier, API, agent tools and agent are built (Steps 1 to 7 of 10). The frontend and deployment are next. See [ROADMAP.md](./ROADMAP.md).
 
 ## How it works
 
@@ -30,6 +30,11 @@ Result: risk score, red flags, what to do next
 ```
 
 Pasted messages are not stored.
+
+Two design rules:
+
+- **The AI never supplies contact details.** The verdict, summary and red flags come from the agent. The "what to do next" steps come from a fixed table in the code, so a phone number or email address cannot be made up.
+- **The app works without the AI.** If there is no API key, or the provider is down or rate limited, the result falls back to the classifier plus the checks that need no network.
 
 ## Stack
 
