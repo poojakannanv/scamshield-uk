@@ -36,9 +36,9 @@
 - [x] Unit tests for each tool
 
 ## Step 7: Agent
-- [ ] Tool-calling loop with a swappable provider (Groq or Gemini)
-- [ ] `/api/analyse` combining the classifier score and the agent's findings
-- [ ] Fallback to classifier-only output when the LLM is unavailable
+- [x] Tool-calling loop with a swappable provider (Groq or Gemini)
+- [x] `/api/analyse` combining the classifier score and the agent's findings
+- [x] Fallback to classifier-only output when the LLM is unavailable
 
 ## Step 8: Frontend
 - [ ] Paste box, risk score, red flags and "what to do next" panel
